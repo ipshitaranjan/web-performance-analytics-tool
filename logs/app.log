@@ -1,0 +1,202 @@
+2026-01-01 20:56:29,891 - WARNING -  * Debugger is active!
+2026-01-01 20:56:29,894 - INFO -  * Debugger PIN: 517-826-859
+2026-01-01 20:57:23,029 - INFO -  * Detected change in 'D:\\PROJECTS\\web-performance-analytics-tool\\app.py', reloading
+2026-01-01 20:57:23,849 - WARNING -  * Debugger is active!
+2026-01-01 20:57:23,857 - INFO -  * Debugger PIN: 517-826-859
+2026-01-01 20:57:44,838 - INFO - Home page accessed | Response time: 0.1055 seconds
+2026-01-01 20:57:44,849 - INFO - 127.0.0.1 - - [01/Jan/2026 20:57:44] "GET / HTTP/1.1" 200 -
+2026-01-01 20:57:45,171 - INFO - 127.0.0.1 - - [01/Jan/2026 20:57:45] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-01-01 20:58:22,779 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-01-01 20:58:22,781 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-01 20:58:22,788 - INFO -  * Restarting with stat
+2026-01-01 20:58:23,356 - WARNING -  * Debugger is active!
+2026-01-01 20:58:23,360 - INFO -  * Debugger PIN: 517-826-859
+2026-01-01 20:58:48,371 - INFO - Home page accessed | Response time: 0.1073 seconds
+2026-01-01 20:58:48,384 - INFO - 127.0.0.1 - - [01/Jan/2026 20:58:48] "GET / HTTP/1.1" 200 -
+2026-01-01 20:58:48,720 - INFO - 127.0.0.1 - - [01/Jan/2026 20:58:48] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-01-01 20:58:49,636 - INFO - Home page accessed | Response time: 0.1020 seconds
+2026-01-01 20:58:49,649 - INFO - 127.0.0.1 - - [01/Jan/2026 20:58:49] "GET / HTTP/1.1" 200 -
+2026-01-01 20:58:49,683 - INFO - 127.0.0.1 - - [01/Jan/2026 20:58:49] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-01-01 20:58:49,851 - INFO - Home page accessed | Response time: 0.1153 seconds
+2026-01-01 20:58:49,851 - INFO - 127.0.0.1 - - [01/Jan/2026 20:58:49] "GET / HTTP/1.1" 200 -
+2026-01-01 20:58:49,870 - INFO - 127.0.0.1 - - [01/Jan/2026 20:58:49] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-01-01 20:58:50,076 - INFO - Home page accessed | Response time: 0.1128 seconds
+2026-01-01 20:58:50,080 - INFO - 127.0.0.1 - - [01/Jan/2026 20:58:50] "GET / HTTP/1.1" 200 -
+2026-01-01 20:58:50,099 - INFO - 127.0.0.1 - - [01/Jan/2026 20:58:50] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-01-01 20:58:50,288 - INFO - Home page accessed | Response time: 0.1069 seconds
+2026-01-01 20:58:50,289 - INFO - 127.0.0.1 - - [01/Jan/2026 20:58:50] "GET / HTTP/1.1" 200 -
+2026-01-01 20:58:50,323 - INFO - 127.0.0.1 - - [01/Jan/2026 20:58:50] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-01-01 21:02:18,651 - INFO -  * Detected change in 'D:\\PROJECTS\\web-performance-analytics-tool\\database\\init_db.py', reloading
+2026-01-01 21:02:18,701 - INFO -  * Restarting with stat
+2026-01-01 21:02:19,410 - WARNING -  * Debugger is active!
+2026-01-01 21:02:19,417 - INFO -  * Debugger PIN: 517-826-859
+2026-01-01 21:21:59,472 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-01-01 21:21:59,474 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-01 21:21:59,477 - INFO -  * Restarting with stat
+2026-01-01 21:22:00,025 - WARNING -  * Debugger is active!
+2026-01-01 21:22:00,030 - INFO -  * Debugger PIN: 517-826-859
+2026-01-01 21:22:07,759 - INFO - Home page accessed | Response time: 0.1112 seconds
+2026-01-01 21:22:07,856 - INFO - 127.0.0.1 - - [01/Jan/2026 21:22:07] "GET / HTTP/1.1" 200 -
+2026-01-01 21:22:08,123 - INFO - 127.0.0.1 - - [01/Jan/2026 21:22:08] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-01-01 21:22:10,991 - INFO - Home page accessed | Response time: 0.1196 seconds
+2026-01-01 21:22:11,061 - INFO - 127.0.0.1 - - [01/Jan/2026 21:22:11] "GET / HTTP/1.1" 200 -
+2026-01-01 21:22:11,088 - INFO - 127.0.0.1 - - [01/Jan/2026 21:22:11] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-01-01 21:32:06,544 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-01-01 21:32:06,545 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-01 21:32:06,564 - INFO -  * Restarting with stat
+2026-01-01 21:32:07,257 - WARNING -  * Debugger is active!
+2026-01-01 21:32:07,261 - INFO -  * Debugger PIN: 517-826-859
+2026-01-01 21:33:33,640 - INFO -  * Detected change in 'D:\\PROJECTS\\web-performance-analytics-tool\\app.py', reloading
+2026-01-01 21:33:33,680 - INFO -  * Restarting with stat
+2026-01-01 21:33:34,272 - WARNING -  * Debugger is active!
+2026-01-01 21:33:34,277 - INFO -  * Debugger PIN: 517-826-859
+2026-01-01 21:33:49,412 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-01-01 21:33:49,412 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-01 21:33:49,414 - INFO -  * Restarting with stat
+2026-01-01 21:33:49,935 - WARNING -  * Debugger is active!
+2026-01-01 21:33:49,939 - INFO -  * Debugger PIN: 517-826-859
+2026-01-01 21:34:27,873 - INFO - Home page accessed | Response time: 0.1140 seconds
+2026-01-01 21:34:28,360 - INFO - 127.0.0.1 - - [01/Jan/2026 21:34:28] "GET / HTTP/1.1" 200 -
+2026-01-01 21:34:29,538 - INFO - Home page accessed | Response time: 0.1127 seconds
+2026-01-01 21:34:29,759 - INFO - 127.0.0.1 - - [01/Jan/2026 21:34:29] "GET / HTTP/1.1" 200 -
+2026-01-01 21:34:30,123 - INFO - 127.0.0.1 - - [01/Jan/2026 21:34:30] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-01-01 21:34:33,087 - INFO - Home page accessed | Response time: 0.1137 seconds
+2026-01-01 21:34:33,225 - INFO - 127.0.0.1 - - [01/Jan/2026 21:34:33] "GET / HTTP/1.1" 200 -
+2026-01-01 21:34:33,251 - INFO - 127.0.0.1 - - [01/Jan/2026 21:34:33] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-01-01 21:34:34,336 - INFO - Home page accessed | Response time: 0.1066 seconds
+2026-01-01 21:34:34,407 - INFO - 127.0.0.1 - - [01/Jan/2026 21:34:34] "GET / HTTP/1.1" 200 -
+2026-01-01 21:34:34,431 - INFO - 127.0.0.1 - - [01/Jan/2026 21:34:34] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-01-01 21:34:36,392 - INFO - Home page accessed | Response time: 0.1128 seconds
+2026-01-01 21:34:36,545 - INFO - 127.0.0.1 - - [01/Jan/2026 21:34:36] "GET / HTTP/1.1" 200 -
+2026-01-01 21:34:36,562 - INFO - 127.0.0.1 - - [01/Jan/2026 21:34:36] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-01-01 21:34:37,935 - INFO - Home page accessed | Response time: 0.1113 seconds
+2026-01-01 21:34:37,990 - INFO - 127.0.0.1 - - [01/Jan/2026 21:34:37] "GET / HTTP/1.1" 200 -
+2026-01-01 21:34:38,011 - INFO - 127.0.0.1 - - [01/Jan/2026 21:34:38] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-01-01 21:37:13,738 - INFO -  * Detected change in 'D:\\PROJECTS\\web-performance-analytics-tool\\app.py', reloading
+2026-01-01 21:37:13,788 - INFO -  * Restarting with stat
+2026-01-01 21:37:14,454 - WARNING -  * Debugger is active!
+2026-01-01 21:37:14,464 - INFO -  * Debugger PIN: 517-826-859
+2026-01-01 21:37:26,284 - INFO - Home page accessed | Response time: 0.1161 seconds
+2026-01-01 21:37:26,439 - INFO - 127.0.0.1 - - [01/Jan/2026 21:37:26] "GET / HTTP/1.1" 200 -
+2026-01-01 21:37:26,819 - INFO - 127.0.0.1 - - [01/Jan/2026 21:37:26] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-01-01 21:38:08,484 - INFO -  * Detected change in 'D:\\PROJECTS\\web-performance-analytics-tool\\app.py', reloading
+2026-01-01 21:38:08,536 - INFO -  * Restarting with stat
+2026-01-01 21:38:09,264 - WARNING -  * Debugger is active!
+2026-01-01 21:38:09,268 - INFO -  * Debugger PIN: 517-826-859
+2026-01-01 21:38:28,993 - INFO -  * Detected change in 'D:\\PROJECTS\\web-performance-analytics-tool\\app.py', reloading
+2026-01-01 21:38:29,056 - INFO -  * Restarting with stat
+2026-01-01 21:38:29,733 - WARNING -  * Debugger is active!
+2026-01-01 21:38:29,744 - INFO -  * Debugger PIN: 517-826-859
+2026-01-01 21:38:32,902 - INFO -  * Detected change in 'D:\\PROJECTS\\web-performance-analytics-tool\\app.py', reloading
+2026-01-01 21:38:32,948 - INFO -  * Restarting with stat
+2026-01-01 21:41:50,449 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-01-01 21:41:50,449 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-01 21:41:50,454 - INFO -  * Restarting with stat
+2026-01-01 21:41:51,076 - WARNING -  * Debugger is active!
+2026-01-01 21:41:51,080 - INFO -  * Debugger PIN: 517-826-859
+2026-01-01 21:42:00,458 - INFO -  * Detected change in 'D:\\PROJECTS\\web-performance-analytics-tool\\app.py', reloading
+2026-01-01 21:42:00,503 - INFO -  * Restarting with stat
+2026-01-01 21:42:01,093 - WARNING -  * Debugger is active!
+2026-01-01 21:42:01,101 - INFO -  * Debugger PIN: 517-826-859
+2026-01-01 21:42:05,408 - ERROR - Unhandled exception occurred: Test error handling
+2026-01-01 21:42:05,409 - INFO - 127.0.0.1 - - [01/Jan/2026 21:42:05] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2026-01-01 21:43:22,148 - ERROR - Unhandled exception occurred: Test error handling
+2026-01-01 21:43:22,149 - INFO - 127.0.0.1 - - [01/Jan/2026 21:43:22] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2026-01-01 21:43:42,743 - INFO -  * Detected change in 'D:\\PROJECTS\\web-performance-analytics-tool\\app.py', reloading
+2026-01-01 21:43:42,791 - INFO -  * Restarting with stat
+2026-01-01 21:43:43,603 - WARNING -  * Debugger is active!
+2026-01-01 21:43:43,608 - INFO -  * Debugger PIN: 517-826-859
+2026-01-01 21:43:48,505 - INFO - Home page accessed | Response time: 0.1150 seconds
+2026-01-01 21:43:48,620 - INFO - 127.0.0.1 - - [01/Jan/2026 21:43:48] "GET / HTTP/1.1" 200 -
+2026-01-01 21:43:49,020 - INFO - 127.0.0.1 - - [01/Jan/2026 21:43:49] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-01-01 21:44:01,289 - INFO -  * Detected change in 'D:\\PROJECTS\\web-performance-analytics-tool\\app.py', reloading
+2026-01-01 21:44:01,359 - INFO -  * Restarting with stat
+2026-01-01 21:44:02,217 - WARNING -  * Debugger is active!
+2026-01-01 21:44:02,222 - INFO -  * Debugger PIN: 517-826-859
+2026-01-01 21:44:05,257 - INFO - Home page accessed | Response time: 0.1038 seconds
+2026-01-01 21:44:05,363 - INFO - 127.0.0.1 - - [01/Jan/2026 21:44:05] "GET / HTTP/1.1" 200 -
+2026-01-01 21:44:05,751 - INFO - 127.0.0.1 - - [01/Jan/2026 21:44:05] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-01-02 14:35:29,560 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-01-02 14:35:29,560 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-02 14:35:29,563 - INFO -  * Restarting with stat
+2026-01-02 14:35:30,019 - WARNING -  * Debugger is active!
+2026-01-02 14:35:30,023 - INFO -  * Debugger PIN: 517-826-859
+2026-01-02 14:36:45,915 - INFO - Home page accessed | Response time: 0.1017 seconds
+2026-01-02 14:36:46,377 - INFO - 127.0.0.1 - - [02/Jan/2026 14:36:46] "GET / HTTP/1.1" 200 -
+2026-01-02 14:36:46,679 - INFO - 127.0.0.1 - - [02/Jan/2026 14:36:46] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-01-02 15:12:43,555 - INFO - Home page accessed | Response time: 0.1089 seconds
+2026-01-02 15:12:43,801 - INFO - 127.0.0.1 - - [02/Jan/2026 15:12:43] "GET / HTTP/1.1" 200 -
+2026-01-02 15:12:43,831 - INFO - 127.0.0.1 - - [02/Jan/2026 15:12:43] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-01-02 15:13:53,299 - INFO - Home page accessed | Response time: 0.1131 seconds
+2026-01-02 15:13:53,494 - INFO - 127.0.0.1 - - [02/Jan/2026 15:13:53] "GET / HTTP/1.1" 200 -
+2026-01-02 15:13:53,537 - INFO - 127.0.0.1 - - [02/Jan/2026 15:13:53] "GET /static/css/style.css HTTP/1.1" 200 -
+2026-01-02 15:14:51,484 - INFO -  * Detected change in 'D:\\PROJECTS\\web-performance-analytics-tool\\app.py', reloading
+2026-01-02 15:14:51,578 - INFO -  * Restarting with stat
+2026-01-02 15:14:52,574 - WARNING -  * Debugger is active!
+2026-01-02 15:14:52,582 - INFO -  * Debugger PIN: 517-826-859
+2026-01-02 15:15:46,171 - INFO -  * Detected change in 'D:\\PROJECTS\\web-performance-analytics-tool\\app.py', reloading
+2026-01-02 15:15:46,203 - INFO -  * Restarting with stat
+2026-01-02 15:15:46,710 - WARNING -  * Debugger is active!
+2026-01-02 15:15:46,714 - INFO -  * Debugger PIN: 517-826-859
+2026-01-02 15:19:06,847 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-01-02 15:19:06,847 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-02 15:19:06,849 - INFO -  * Restarting with stat
+2026-01-02 15:19:07,301 - WARNING -  * Debugger is active!
+2026-01-02 15:19:07,305 - INFO -  * Debugger PIN: 517-826-859
+2026-01-02 15:19:11,208 - INFO - Home page accessed | Response time: 101.3639 seconds
+2026-01-02 15:19:11,462 - INFO - 127.0.0.1 - - [02/Jan/2026 15:19:11] "GET / HTTP/1.1" 200 -
+2026-01-02 15:19:11,481 - ERROR - Unhandled exception occurred: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-01-02 15:19:11,481 - INFO - 127.0.0.1 - - [02/Jan/2026 15:19:11] "[35m[1mGET /static/js/script.js HTTP/1.1[0m" 500 -
+2026-01-02 15:19:11,670 - INFO - 127.0.0.1 - - [02/Jan/2026 15:19:11] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-01-02 15:22:52,185 - INFO - Home page accessed | Response time: 101.6376 seconds
+2026-01-02 15:22:52,344 - INFO - 127.0.0.1 - - [02/Jan/2026 15:22:52] "GET / HTTP/1.1" 200 -
+2026-01-02 15:22:52,368 - ERROR - Unhandled exception occurred: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-01-02 15:22:52,369 - INFO - 127.0.0.1 - - [02/Jan/2026 15:22:52] "[35m[1mGET /static/js/script.js HTTP/1.1[0m" 500 -
+2026-01-02 15:22:52,390 - INFO - 127.0.0.1 - - [02/Jan/2026 15:22:52] "GET /static/css/style.css HTTP/1.1" 200 -
+2026-01-02 15:23:19,846 - INFO - Home page accessed | Response time: 112.5083 seconds
+2026-01-02 15:23:19,975 - INFO - 127.0.0.1 - - [02/Jan/2026 15:23:19] "GET / HTTP/1.1" 200 -
+2026-01-02 15:23:19,994 - ERROR - Unhandled exception occurred: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-01-02 15:23:19,994 - INFO - 127.0.0.1 - - [02/Jan/2026 15:23:19] "[35m[1mGET /static/js/script.js HTTP/1.1[0m" 500 -
+2026-01-02 15:23:20,013 - INFO - 127.0.0.1 - - [02/Jan/2026 15:23:20] "GET /static/css/style.css HTTP/1.1" 200 -
+2026-01-02 15:23:21,599 - INFO - Home page accessed | Response time: 109.8366 seconds
+2026-01-02 15:23:21,678 - INFO - 127.0.0.1 - - [02/Jan/2026 15:23:21] "GET / HTTP/1.1" 200 -
+2026-01-02 15:23:21,704 - INFO - 127.0.0.1 - - [02/Jan/2026 15:23:21] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-01-02 15:23:21,708 - ERROR - Unhandled exception occurred: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-01-02 15:23:21,709 - INFO - 127.0.0.1 - - [02/Jan/2026 15:23:21] "[35m[1mGET /static/js/script.js HTTP/1.1[0m" 500 -
+2026-01-02 15:24:05,860 - INFO - Home page accessed | Response time: 112.3221 seconds
+2026-01-02 15:24:05,951 - INFO - 127.0.0.1 - - [02/Jan/2026 15:24:05] "GET / HTTP/1.1" 200 -
+2026-01-02 15:24:05,980 - ERROR - Unhandled exception occurred: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-01-02 15:24:05,981 - INFO - 127.0.0.1 - - [02/Jan/2026 15:24:05] "[35m[1mGET /static/js/script.js HTTP/1.1[0m" 500 -
+2026-01-02 15:24:05,990 - INFO - 127.0.0.1 - - [02/Jan/2026 15:24:05] "GET /static/css/style.css HTTP/1.1" 200 -
+2026-01-02 15:24:42,192 - INFO - Home page accessed | Response time: 113.2026 seconds
+2026-01-02 15:24:42,289 - INFO - 127.0.0.1 - - [02/Jan/2026 15:24:42] "GET / HTTP/1.1" 200 -
+2026-01-02 15:24:42,320 - ERROR - Unhandled exception occurred: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-01-02 15:24:42,321 - INFO - 127.0.0.1 - - [02/Jan/2026 15:24:42] "[35m[1mGET /static/js/script.js HTTP/1.1[0m" 500 -
+2026-01-02 15:24:42,333 - INFO - 127.0.0.1 - - [02/Jan/2026 15:24:42] "GET /static/css/style.css HTTP/1.1" 200 -
+2026-01-02 15:25:17,128 - INFO - Home page accessed | Response time: 102.6769 seconds
+2026-01-02 15:25:17,261 - INFO - 127.0.0.1 - - [02/Jan/2026 15:25:17] "GET / HTTP/1.1" 200 -
+2026-01-02 15:25:17,284 - ERROR - Unhandled exception occurred: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-01-02 15:25:17,285 - INFO - 127.0.0.1 - - [02/Jan/2026 15:25:17] "[35m[1mGET /static/js/script.js HTTP/1.1[0m" 500 -
+2026-01-02 15:25:17,294 - INFO - 127.0.0.1 - - [02/Jan/2026 15:25:17] "GET /static/css/style.css HTTP/1.1" 200 -
+2026-01-02 15:25:19,216 - INFO - Home page accessed | Response time: 103.5082 seconds
+2026-01-02 15:25:19,299 - INFO - 127.0.0.1 - - [02/Jan/2026 15:25:19] "GET / HTTP/1.1" 200 -
+2026-01-02 15:25:19,327 - INFO - 127.0.0.1 - - [02/Jan/2026 15:25:19] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-01-02 15:25:19,332 - ERROR - Unhandled exception occurred: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-01-02 15:25:19,333 - INFO - 127.0.0.1 - - [02/Jan/2026 15:25:19] "[35m[1mGET /static/js/script.js HTTP/1.1[0m" 500 -
+2026-01-02 15:26:07,322 - INFO - Home page accessed | Response time: 114.4228 seconds
+2026-01-02 15:26:07,493 - INFO - 127.0.0.1 - - [02/Jan/2026 15:26:07] "GET / HTTP/1.1" 200 -
+2026-01-02 15:26:07,520 - ERROR - Unhandled exception occurred: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-01-02 15:26:07,520 - INFO - 127.0.0.1 - - [02/Jan/2026 15:26:07] "[35m[1mGET /static/js/script.js HTTP/1.1[0m" 500 -
+2026-01-02 15:26:07,535 - INFO - 127.0.0.1 - - [02/Jan/2026 15:26:07] "GET /static/css/style.css HTTP/1.1" 200 -
+2026-01-02 15:30:55,492 - INFO - Home page accessed | Response time: 113.1463 seconds
+2026-01-02 15:30:55,725 - INFO - 127.0.0.1 - - [02/Jan/2026 15:30:55] "GET / HTTP/1.1" 200 -
+2026-01-02 15:30:55,752 - ERROR - Unhandled exception occurred: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-01-02 15:30:55,752 - INFO - 127.0.0.1 - - [02/Jan/2026 15:30:55] "[35m[1mGET /static/js/script.js HTTP/1.1[0m" 500 -
+2026-01-02 15:30:55,760 - INFO - 127.0.0.1 - - [02/Jan/2026 15:30:55] "GET /static/css/style.css HTTP/1.1" 200 -

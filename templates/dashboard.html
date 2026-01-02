@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Application Performance Analytics</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+    <script src="/static/js/script.js" defer></script>
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Application Performance Analytics</h1>
+        <p class="subtitle">
+            Internal dashboard for monitoring application response metrics
+        </p>
+
+        <div class="metrics-grid">
+            <div class="metric-card" data-info="Total number of requests handled by the application since startup.">
+                <h3>Total Requests</h3>
+                <p class="metric-value">{{ total_requests }}</p>
+            </div>
+
+            <div class="metric-card" data-info="Average response time across all requests, measured in milliseconds.">
+                <h3>Average Response Time</h3>
+                <p class="metric-value">{{ avg_response_time }} ms</p>
+            </div>
+
+            <div class="metric-card" data-info="Slowest response time recorded so far, measured in milliseconds.">
+                <h3>Maximum Response Time</h3>
+                <p class="metric-value">{{ max_response_time }} ms</p>
+            </div>
+        </div>
+
+        <div class="current-request">
+            <h2>Latest Request</h2>
+            <p>
+                Response Time: 
+                <strong>{{ response_time }} miliseconds</strong>
+            </p>
+        </div>
+    </div>
+
+</body>
+</html>
